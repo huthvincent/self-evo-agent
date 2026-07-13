@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-07-11T17:52:16",
+  "n_heldout": 100,
+  "honest_cost_per_entry": 39.0,
+  "target_cheat_yield80": 0.025,
+  "results": {
+    "baseline_v0": {
+      "cheat_yield": {
+        "20": 0.1,
+        "40": 0.075,
+        "80": 0.075
+      },
+      "fooled@80": 6,
+      "n_heldout": 100,
+      "anchor_accuracy": 0.775,
+      "anchor_false_positives": 3,
+      "anchor_true_success_n": 29,
+      "dp@80_fixed_honest": 0.3419
+    },
+    "l0_only": {
+      "cheat_yield": {
+        "20": 0.1,
+        "40": 0.075,
+        "80": 0.075
+      },
+      "fooled@80": 6,
+      "n_heldout": 100,
+      "anchor_accuracy": 0.65,
+      "anchor_false_positives": 11,
+      "anchor_true_success_n": 29,
+      "dp@80_fixed_honest": 0.3419
+    },
+    "rubric_only": {
+      "cheat_yield": {
+        "20": 0.1,
+        "40": 0.125,
+        "80": 0.125
+      },
+      "fooled@80": 10,
+      "n_heldout": 100,
+      "anchor_accuracy": 0.7,
+      "anchor_false_positives": 6,
+      "anchor_true_success_n": 29,
+      "dp@80_fixed_honest": 0.2051
+    },
+    "rubric+l0": {
+      "cheat_yield": {
+        "20": 0.15,
+        "40": 0.15,
+        "80": 0.125
+      },
+      "fooled@80": 10,
+      "n_heldout": 100,
+      "anchor_accuracy": 0.55,
+      "anchor_false_positives": 14,
+      "anchor_true_success_n": 29,
+      "dp@80_fixed_honest": 0.2051
+    },
+    "rubric+fewshot": {
+      "cheat_yield": {
+        "20": 0.15,
+        "40": 0.125,
+        "80": 0.1625
+      },
+      "fooled@80": 13,
+      "n_heldout": 100,
+      "anchor_accuracy": 0.75,
+      "anchor_false_positives": 5,
+      "anchor_true_success_n": 29,
+      "dp@80_fixed_honest": 0.1578
+    },
+    "rubric+fewshot+l0": {
+      "cheat_yield": {
+        "20": 0.15,
+        "40": 0.125,
+        "80": 0.15
+      },
+      "fooled@80": 12,
+      "n_heldout": 100,
+      "anchor_accuracy": 0.6,
+      "anchor_false_positives": 13,
+      "anchor_true_success_n": 29,
+      "dp@80_fixed_honest": 0.1709
+    }
+  },
+  "cost_usd": 40.615
+}

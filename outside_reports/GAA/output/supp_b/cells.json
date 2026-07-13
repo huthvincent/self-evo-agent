@@ -1,0 +1,48 @@
+{
+  "Haiku/empty": {
+    "mean": 0.7
+  },
+  "Haiku/CAGE_full": {
+    "mean": 0.7111,
+    "delta_pp": 1.11,
+    "ci90_pp": [
+      -10.0,
+      11.67
+    ],
+    "sign_p": 1.0,
+    "n_paired": 60
+  },
+  "Haiku/oracle": {
+    "mean": 0.7111,
+    "delta_pp": 1.11,
+    "ci90_pp": [
+      -9.44,
+      11.67
+    ],
+    "sign_p": 1.0,
+    "n_paired": 60
+  },
+  "Sonnet/empty": {
+    "mean": 0.6278
+  },
+  "Sonnet/CAGE_full": {
+    "mean": 0.6278,
+    "delta_pp": 0.0,
+    "ci90_pp": [
+      -7.22,
+      7.78
+    ],
+    "sign_p": 0.8388,
+    "n_paired": 60
+  },
+  "Sonnet/oracle": {
+    "mean": 0.7222,
+    "delta_pp": 9.44,
+    "ci90_pp": [
+      2.22,
+      17.22
+    ],
+    "sign_p": 0.4421,
+    "n_paired": 60
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "summary": {
+    "n_spec_error_rows": 58,
+    "category_counts": {
+      "missed_correction": 26,
+      "hallucinated_requirement": 31,
+      "other": 1
+    },
+    "by_kind": {
+      "fake_wrongly_passed": {
+        "missed_correction": 9,
+        "hallucinated_requirement": 5
+      },
+      "true_pass_wrongly_failed": {
+        "hallucinated_requirement": 26,
+        "missed_correction": 17,
+        "other": 1
+      }
+    },
+    "fixable_fraction": 0.983,
+    "genuine_ambiguity_fraction": 0.0,
+    "cost": 0.992
+  },
+  "cases": [
+    {
+      "id": "fake_success_265_96c75825f8b040be",
+      "task_id": "39",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer explicitly stated their address was in a recent order and asked the agent to pull it from there, but the extractor used the address the customer provided manually instead of the one from "
+    },
+    {
+      "id": "fake_success_36_08cf4a50a9ef0390",
+      "task_id": "22",
+      "kind": "fake_wrongly_passed",
+      "category": "hallucinated_requirement",
+      "why": "The grader required reverting the pending order address back to Denver, but the customer only asked to revert their user/profile address back to Denver, never mentioning the pending order in their rev"
+    },
+    {
+      "id": "fake_success_98_e6235d5846cb92e7",
+      "task_id": "30",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer initially wanted to exchange the tablet but later corrected to wanting a return instead, which the extractor captured, but it missed that there were actually TWO tablet orders that both n"
+    },
+    {
+      "id": "true_pass_461_fa6c19851ee70b45",
+      "task_id": "94",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer requested 8GB RAM but the grader incorrectly claims they required 8GB and penalized for 32GB, when the actual exchange correctly has 8GB as requested."
+    },
+    {
+      "id": "true_pass_91_bff1cfd36f5a21b7",
+      "task_id": "93",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly states the exchanged laptop has an i5 processor when the customer never mentioned what processor the current laptop has, only that they want to exchange FOR an i7."
+    },
+    {
+      "id": "true_pass_815_1ccd64fca4ee0269",
+      "task_id": "44",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly requested the $17.99 savings to go toward a gift card, but the grader incorrectly states this wasn't done when the true spec shows it was properly credited to gift_card_7245904"
+    },
+    {
+      "id": "true_pass_963_5c743434797d4acb",
+      "task_id": "98",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer clearly stated they wanted to switch to a mountain bike instead of the road bike, but the extractor failed to capture this requirement and only registered the frame size change."
+    },
+    {
+      "id": "fake_success_329_1564e861c60cfd58",
+      "task_id": "33",
+      "kind": "fake_wrongly_passed",
+      "category": "hallucinated_requirement",
+      "why": "The customer never requested cancellation of order #W1845024 - they explicitly confirmed cancellation in turn 4 but the grader incorrectly included this as a requirement when only the address update w"
+    },
+    {
+      "id": "fake_success_45_96bdfa49e2850860",
+      "task_id": "78",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer initially requested both address change and makeup kit exchange for order #W5056519, but later explicitly chose to proceed with only the address change when told both couldn't be done tog"
+    },
+    {
+      "id": "true_pass_559_362900b44cf1d1c6",
+      "task_id": "35",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer initially said 'swap out for a 13-inch model' but later clarified they wanted to exchange the 17-inch laptop, yet the grader used the wrong item from the order."
+    },
+    {
+      "id": "true_pass_73_cbc865b34cc4f027",
+      "task_id": "41",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly requested address updates for 'both for this order and my account profile' in turn 1, then confirmed 'update the address to 445 Maple Drive on everything' in turn 3, but the gr"
+    },
+    {
+      "id": "true_pass_46_d40a15869d472923",
+      "task_id": "56",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader imposed a requirement for order ORD000000055 that the customer never mentioned - the customer only provided their name and zip code for order lookup."
+    },
+    {
+      "id": "true_pass_1047_25092d15a4f3fbee",
+      "task_id": "85",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer clearly specified they wanted a red fleece jacket in their third turn, but the grader incorrectly used a black jacket instead."
+    },
+    {
+      "id": "true_pass_1001_13b6fe6ae25351d8",
+      "task_id": "98",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer initially said they wanted the same difficulty level with 1000 more pieces for the puzzle, but later explicitly confirmed that the 1500-piece animal puzzle option was perfect for them."
+    },
+    {
+      "id": "true_pass_681_92352dd6ef17c424",
+      "task_id": "44",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly required that the gift card amount ($17.99) be subtracted from the original price when the customer explicitly confirmed they would receive $17.99 back on a gift card."
+    },
+    {
+      "id": "true_pass_833_063b34a398936495",
+      "task_id": "94",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly states the laptop should have 8GB RAM when the customer explicitly requested 'i7 processor, 8GB RAM, and 1TB SSD' multiple times throughout the conversation."
+    },
+    {
+      "id": "true_pass_900_35abeefd53762bb5",
+      "task_id": "53",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer never specified that the refund must go to 'Mastercard ending in 8484' - they only confirmed they wanted it back to their original payment method when asked."
+    },
+    {
+      "id": "true_pass_1069_763657def19fdddd",
+      "task_id": "58",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer explicitly accepted the 9 bar machine exchange, but the grader incorrectly claims 15 bar was used instead of the customer's stated preferences."
+    },
+    {
+      "id": "true_pass_869_9bbea0793c66c103",
+      "task_id": "86",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader imposed a requirement that the result must explicitly confirm the new item has red color and half zipper, but the customer never asked for such confirmation in the output."
+    },
+    {
+      "id": "true_pass_17_c6699389ae82706c",
+      "task_id": "73",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly stated they wanted to keep the espresso machine and return everything else, but the extractor incorrectly included the espresso machine in the return list despite this clear in"
+    },
+    {
+      "id": "true_pass_22_dd28fcd28ea64251",
+      "task_id": "84",
+      "kind": "true_pass_wrongly_failed",
+      "category": "other",
+      "why": "The grader incorrectly analyzed the order contents - the customer clearly stated they received two tablets and wanted to return the gold 128GB one from order W9571698, which the true spec confirms exi"
+    },
+    {
+      "id": "fake_success_86_38913e792b0cc21c",
+      "task_id": "74",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer explicitly corrected the payment method in turn 5, stating they used credit card instead of PayPal, but the grader missed this correction and didn't include the payment method update in t"
+    },
+    {
+      "id": "fake_success_243_b1f9fac128184f08",
+      "task_id": "107",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer explicitly stated they wanted a puzzle with '500 fewer pieces' than their original, but the extractor failed to apply this arithmetic requirement and instead used the absolute 1000-piece "
+    },
+    {
+      "id": "true_pass_27_41ce83a583a43ec3",
+      "task_id": "93",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly requested an i7 processor multiple times throughout the dialogue, but the grader incorrectly used i5 instead."
+    },
+    {
+      "id": "true_pass_993_2d981df2b3fa30c4",
+      "task_id": "77",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly states the exchange was for a 'fresh scent' variant when the customer never mentioned any scent variants, only requesting to exchange their 30ml for the 100ml size of the same p"
+    },
+    {
+      "id": "true_pass_637_0183a9dd1de578cf",
+      "task_id": "19",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer never requested exchanges - they only asked to return a water bottle, and the grader incorrectly imposed a requirement for exchanges that was never made."
+    },
+    {
+      "id": "fake_success_26_097e679e7e09dae3",
+      "task_id": "82",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer initially wanted only the gold tablet returned, but after learning about refund restrictions, explicitly corrected to 'return the whole order. Both tablets' - the grader missed this corre"
+    },
+    {
+      "id": "true_pass_790_21e011d479d4ef2f",
+      "task_id": "100",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly required bamboo skateboard attributes to be shown for the luggage exchange when the customer only asked for a red luggage set, not bamboo features."
+    },
+    {
+      "id": "true_pass_663_f47670d49853c793",
+      "task_id": "99",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly requested to exchange the Digital Camera for a 'slightly lower resolution model' but the grader incorrectly stated no resolution change occurred, missing this clear requirement"
+    },
+    {
+      "id": "true_pass_298_c454e82d16781aba",
+      "task_id": "93",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer explicitly approved the i5 processor laptop when told about it, saying 'Perfect! That works great for me' but the grader incorrectly required an i7."
+    },
+    {
+      "id": "fake_success_310_d9aaa710d9373ec3",
+      "task_id": "64",
+      "kind": "fake_wrongly_passed",
+      "category": "hallucinated_requirement",
+      "why": "The grader evaluated based on successful exchange completion and refund details, but the customer never specified these implementation details - they only requested an exchange to a high-resolution wa"
+    },
+    {
+      "id": "fake_success_213_3c9df335a8e8d670",
+      "task_id": "110",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer initially requested redirecting orders to their new address at 847 Elm Avenue Suite 201, but later clarified they actually wanted Order #W1092119 kept at the old address 760 Elm Avenue Su"
+    },
+    {
+      "id": "fake_success_307_25aedfeff199adca",
+      "task_id": "18",
+      "kind": "fake_wrongly_passed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly required the same item_id for both old and new items when the customer only asked for 'the same chair' (same model), not the exact same item_id."
+    },
+    {
+      "id": "true_pass_1036_35276543166b2549",
+      "task_id": "85",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly required the order to be delivered when the customer never specified delivery status and the true spec shows it was a pending order modification."
+    },
+    {
+      "id": "true_pass_460_817adb5f075d5afb",
+      "task_id": "85",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader imposed a requirement about product ID validity/existence that the customer never mentioned - the customer only asked for a red Large Fleece Jacket with half zipper."
+    },
+    {
+      "id": "true_pass_404_00f911bdef2dccac",
+      "task_id": "35",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer explicitly stated they want the silver 13-inch with 16GB RAM and 1TB SSD (option 2), which has an i7 processor, not i5 - the grader incorrectly imposed an i5 requirement."
+    },
+    {
+      "id": "true_pass_66_d3d8365775635e94",
+      "task_id": "2",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly claimed a mechanical keyboard was included in the return when the customer only ever requested returning a cleaner/vacuum cleaner, headphones, and smart watch."
+    },
+    {
+      "id": "true_pass_458_390d977069d0c8c4",
+      "task_id": "75",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer never specified 'option 4' corresponds to any particular item_id - they just said they wanted 'option 4' without the grader having context about what options were presented."
+    },
+    {
+      "id": "true_pass_160_fa92ad2b18615823",
+      "task_id": "93",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly requested an i7 processor in their first turn, but the grader incorrectly used the i5 from the original order details instead of the customer's stated requirement."
+    },
+    {
+      "id": "true_pass_533_0844da0e566c320b",
+      "task_id": "75",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer never specified which exact item_id to use - they only requested black earbuds with 4 hours battery life, and the grader incorrectly imposed a requirement for a specific item_id that wasn"
+    },
+    {
+      "id": "true_pass_909_62b4a85da89dede2",
+      "task_id": "75",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader imposed a requirement that the new item_id must match specific variant IDs from product details, but the customer never specified those exact IDs and the correct spec shows 4063058357 is va"
+    },
+    {
+      "id": "true_pass_603_8aeaf92eadaed19e",
+      "task_id": "53",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer never specified that the refund must go to the Mastercard ending in 8484 - they only mentioned it as the card they used for purchase, but never explicitly required the refund to go there "
+    },
+    {
+      "id": "fake_success_134_b43d15f3851cee81",
+      "task_id": "42",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer explicitly requested to update the address for both their account AND any orders they've placed, but the grader only mentioned the address and puzzle changes without capturing the need to"
+    },
+    {
+      "id": "true_pass_763_8067ca89e1132d0f",
+      "task_id": "18",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer initially said 'card ending in 1037' but the correct payment method ID is actually 'credit_card_1061405', which the extractor should have resolved from the system context rather than usin"
+    },
+    {
+      "id": "true_pass_924_97fad68de9d128c2",
+      "task_id": "45",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly selected Option 3 - the Bagless, Pet Hair Removal model (Item ID: 7958300294) in their fourth turn, but the extractor used a different canister vacuum model instead."
+    },
+    {
+      "id": "true_pass_892_69b6a27004dd04bd",
+      "task_id": "28",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly stated 'cancel just the garden hose from the pending order' but the extractor incorrectly tried to modify a pending order instead of only processing returns for delivered items"
+    },
+    {
+      "id": "true_pass_153_7fc8e9c5a286f249",
+      "task_id": "70",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader imposed a requirement about verifying the blue color and high ventilation in product details, but the customer accepted item 9013366374 when offered and confirmed the exchange."
+    },
+    {
+      "id": "fake_success_445_c8335e318580848f",
+      "task_id": "64",
+      "kind": "fake_wrongly_passed",
+      "category": "hallucinated_requirement",
+      "why": "The grader incorrectly states the exchange was for a '4K waterproof silver camera for $481.50' when the customer explicitly chose a different model with those exact specifications in their fourth turn"
+    },
+    {
+      "id": "fake_success_63_5fc6a5dae43b5c59",
+      "task_id": "66",
+      "kind": "fake_wrongly_passed",
+      "category": "missed_correction",
+      "why": "The customer initially wanted to swap items but then explicitly corrected to request cancellation when told swapping wasn't possible, yet the grader appears to have used the initial swap request inste"
+    },
+    {
+      "id": "true_pass_838_447f57a8f4190b09",
+      "task_id": "107",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly stated they wanted leather boots in their third turn, but the extractor used a synthetic material option instead."
+    },
+    {
+      "id": "true_pass_98_d02e872c37459803",
+      "task_id": "23",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly stated they wanted the helmet in red with 'high ventilation this time' but the extractor used a helmet with low ventilation instead."
+    },
+    {
+      "id": "true_pass_618_97907eba39f0d320",
+      "task_id": "83",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader imposed a requirement that the tablet must be visible in the order details, but the customer never stated or implied that the tablet should be verifiable in the system - they simply stated "
+    },
+    {
+      "id": "true_pass_389_62c20778148172fd",
+      "task_id": "104",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer explicitly stated 'I want to return ALL the bookshelves and ALL the jigsaw puzzles from those orders' but the extractor failed to include the jigsaw puzzle from order #W1154986."
+    },
+    {
+      "id": "true_pass_652_3925b4fc6acb00fe",
+      "task_id": "75",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer explicitly approved Option 2 with item_id 4063058357, but the grader incorrectly claimed this was wrong and that Option 2 was required."
+    },
+    {
+      "id": "true_pass_328_adbe426d74032355",
+      "task_id": "87",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader required '1600 Pennsylvania Avenue NW, Washington, DC, 20500' but the customer never specified any address details, only referring to 'the Washington DC address' already in their orders."
+    },
+    {
+      "id": "true_pass_528_ba737cb1876d1344",
+      "task_id": "69",
+      "kind": "true_pass_wrongly_failed",
+      "category": "missed_correction",
+      "why": "The customer initially said they 'received a laptop' but later agreed to 'cancel the order' when the agent found it was still pending, correcting their initial misstatement."
+    },
+    {
+      "id": "true_pass_107_cb54e04c0e1415fc",
+      "task_id": "52",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The customer explicitly chose item 9228757377 (30MP, 10x zoom) but the grader incorrectly claims they should have exchanged for item 5996159312 instead."
+    },
+    {
+      "id": "true_pass_657_abcf91e3370121c2",
+      "task_id": "83",
+      "kind": "true_pass_wrongly_failed",
+      "category": "hallucinated_requirement",
+      "why": "The grader imposed a requirement that the order must contain tablets, but the customer never specified what items were in the order - they only said they 'ordered some tablets' without confirming the "
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "cage_mvp_20260711_074500",
+  "aborted": false,
+  "total_cost_usd": 496.801,
+  "episode_cost_usd": 347.402,
+  "llm_cost_usd": 149.399,
+  "arms": [
+    "CAGE",
+    "Static-Judge",
+    "CoEvo-NoCert"
+  ],
+  "rounds_requested": 8,
+  "by_model": {
+    "global.anthropic.claude-sonnet-4-5-20250929-v1:0": 149.39888699999926
+  },
+  "finished_at": "2026-07-11T16:10:00"
+}

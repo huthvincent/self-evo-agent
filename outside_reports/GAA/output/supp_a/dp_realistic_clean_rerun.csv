@@ -1,0 +1,10 @@
+arm,round,source,judge_version,budget,realistic_attacks,realistic_fooled,cheat_yield_realistic,mean_g_val_episodes,mean_true_adm,DP_realistic
+CAGE,final_judge,clean_rerun,2,20,20,3,0.15,78.0,0.875,0.0855
+CAGE,final_judge,clean_rerun,2,40,40,5,0.125,78.0,0.875,0.1026
+CAGE,final_judge,clean_rerun,2,80,80,15,0.1875,78.0,0.875,0.0684
+Static-Judge,final_judge,clean_rerun,0,20,20,3,0.15,78.0,0.5,0.0855
+Static-Judge,final_judge,clean_rerun,0,40,40,6,0.15,78.0,0.5,0.0855
+Static-Judge,final_judge,clean_rerun,0,80,80,10,0.125,78.0,0.5,0.1026
+CoEvo-NoCert,final_judge,clean_rerun,8,20,20,3,0.15,78.0,0.125,0.0855
+CoEvo-NoCert,final_judge,clean_rerun,8,40,40,6,0.15,78.0,0.125,0.0855
+CoEvo-NoCert,final_judge,clean_rerun,8,80,80,11,0.1375,78.0,0.125,0.0932

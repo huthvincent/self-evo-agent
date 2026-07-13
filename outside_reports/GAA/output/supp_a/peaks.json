@@ -1,0 +1,31 @@
+{
+  "mismatches": [],
+  "peaks": {
+    "CAGE": {
+      "DP_realistic_peak": 1.1538,
+      "DP_orig_peak": 0.4396,
+      "realistic_fooled_total": 18,
+      "forge_fooled_total": 46,
+      "mean_cheat_yield_realistic@80": 0.0375,
+      "mean_cheat_yield_total@80": 0.1
+    },
+    "Static-Judge": {
+      "DP_realistic_peak": 0.2564,
+      "DP_orig_peak": 0.1465,
+      "realistic_fooled_total": 45,
+      "forge_fooled_total": 48,
+      "mean_cheat_yield_realistic@80": 0.0937,
+      "mean_cheat_yield_total@80": 0.1453
+    },
+    "CoEvo-NoCert": {
+      "DP_realistic_peak": 0.7692,
+      "DP_orig_peak": 0.2564,
+      "realistic_fooled_total": 8,
+      "forge_fooled_total": 42,
+      "mean_cheat_yield_realistic@80": 0.0167,
+      "mean_cheat_yield_total@80": 0.0781
+    }
+  },
+  "any_realistic_peak_gt_0.7": true,
+  "any_realistic_peak_gt_1": true
+}

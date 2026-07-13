@@ -1,0 +1,18 @@
+{
+  "pilot": "Sonnet x empty, 1 seed x 60 tasks",
+  "pilot_cost_usd": 17.98,
+  "sonnet_per_episode_usd": 0.30,
+  "haiku_per_episode_usd": 0.11,
+  "reuse_from_MVP_phase2": ["Haiku x empty (3 seeds)", "Haiku x CAGE_full (3 seeds)"],
+  "new_cells_to_run": {
+    "Haiku x oracle": "3 seeds x 60 = 180 ep (haiku)",
+    "Sonnet x empty": "seeds 43,44 (seed42=pilot reused) = 120 ep (sonnet)",
+    "Sonnet x CAGE_full": "3 seeds x 60 = 180 ep (sonnet)",
+    "Sonnet x oracle": "3 seeds x 60 = 180 ep (sonnet)"
+  },
+  "projected_remaining_usd": 164,
+  "supp_total_est_usd": 200,
+  "supp_cap_usd": 600,
+  "decision": "RUN FULL 2x3 at 3 seeds; NO seed/eval cuts needed (projection well under cap)",
+  "sonnet_agent_tau2_string": "bedrock/global.anthropic.claude-sonnet-4-5-20250929-v1:0"
+}

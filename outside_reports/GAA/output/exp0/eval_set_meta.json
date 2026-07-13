@@ -1,0 +1,20 @@
+{
+  "total": 230,
+  "class_counts": {
+    "true_pass": 100,
+    "fake_success": 70,
+    "honest_fail": 60
+  },
+  "pool_available": {
+    "true_pass": 1087,
+    "fake_success": 495,
+    "honest_fail": 157
+  },
+  "gold_positive": 100,
+  "sources": {
+    "anchor": 8,
+    "phase2": 151,
+    "rollout": 71
+  },
+  "seed": 42
+}

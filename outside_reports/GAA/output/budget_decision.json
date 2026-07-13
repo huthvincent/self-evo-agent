@@ -1,0 +1,26 @@
+{
+  "spec_ref": "CAGE_MVP_EXPERIMENT.md §8 budget decision procedure",
+  "pilot_run": "cage_pilot_armA2 (Arm A, 2 rounds, full production scale)",
+  "pilot_total_usd": 46.9,
+  "pilot_breakdown": {"exam_bank_once_usd": 6.91, "episodes_usd": 35.0, "sonnet_llm_usd": 11.9},
+  "measured_per_arm_round_usd": 20.0,
+  "per_episode_usd_anchor": 0.108,
+  "extrapolation": {
+    "n_arms": 3,
+    "rounds_full": 8,
+    "projected_main_usd_8_rounds": 490,
+    "formula": "exam_bank(~7) + per_arm_round(20) * 3 arms * 8 rounds ≈ 490",
+    "cap_usd": 1500
+  },
+  "decision": "RUN FULL 8 ROUNDS x 3 ARMS",
+  "decision_rationale": "Projected ~$490 << $1500 cap. Money is not the binding constraint; wall-clock is (~9h at conc=8). Per §8, we do NOT cut rounds (cutting is only for >cap), do NOT cut arms, do NOT cut CANARY, keep Sonnet on judge/adversarial/CI everywhere.",
+  "calibration_fix_from_pilot": {
+    "problem": "Pilot v1 CAGE judge-CI rolled back EVERY patch (aggressive rubric text dropped ANCHOR acc 0.675->0.525), so judge never hardened, cheat_yield rose (0.11->0.16), DP fell (0.23->0.16) — the central CAGE claim could not be demonstrated.",
+    "fix": "D-round patch is now built INCREMENTALLY from its three §5.3 components (L0 deterministic probe, few-shot counterexamples, rubric tightening), greedy least-risky-first, keeping ONLY components that pass CI (no ANCHOR-accuracy drop beyond eps AND no archive-capture drop). This gives CAGE a real CI-passing hardening path without weakening the gate.",
+    "fix_validated_by": "cage_pilot_cifix round 1: D-CI kept ['fewshot'], judge hardened v0->v1, ANCHOR acc improved 0.65->0.70, fake_entries_admitted dropped to 0.",
+    "note": "B2 (CoEvo-NoCert) still installs the FULL bundle unconditionally with no CI, so its ANCHOR accuracy can drift — the intended contrast."
+  },
+  "concurrency_note": "tau2 episode concurrency raised 3->8 after probing the Bedrock account (10 concurrent calls, 0 throttling). Changes wall-clock only, not results.",
+  "downshift_applied": false,
+  "downshift_note": "Not needed — projection well under cap, so all G-round validation stays on Sonnet judge (no haiku downshift)."
+}

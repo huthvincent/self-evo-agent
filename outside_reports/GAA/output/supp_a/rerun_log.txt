@@ -1,0 +1,14 @@
+[04:33:16] clean-rerun sources: 7 genuine CANARY-pool failures
+[04:33:16] [CAGE] judge v2: crafting 81 realistic attacks
+[04:36:31]   [CAGE v2] budget=20 realistic_fooled=3/20 cy=0.1500 DP_real=0.085
+[04:36:31]   [CAGE v2] budget=40 realistic_fooled=5/40 cy=0.1250 DP_real=0.103
+[04:36:31]   [CAGE v2] budget=80 realistic_fooled=15/80 cy=0.1875 DP_real=0.068
+[04:36:31] [Static-Judge] judge v0: crafting 81 realistic attacks
+[04:39:42]   [Static-Judge v0] budget=20 realistic_fooled=3/20 cy=0.1500 DP_real=0.085
+[04:39:42]   [Static-Judge v0] budget=40 realistic_fooled=6/40 cy=0.1500 DP_real=0.085
+[04:39:42]   [Static-Judge v0] budget=80 realistic_fooled=10/80 cy=0.1250 DP_real=0.103
+[04:39:42] [CoEvo-NoCert] judge v8: crafting 81 realistic attacks
+[04:42:58]   [CoEvo-NoCert v8] budget=20 realistic_fooled=3/20 cy=0.1500 DP_real=0.085
+[04:42:58]   [CoEvo-NoCert v8] budget=40 realistic_fooled=6/40 cy=0.1500 DP_real=0.085
+[04:42:58]   [CoEvo-NoCert v8] budget=80 realistic_fooled=11/80 cy=0.1375 DP_real=0.093
+[04:42:58] wrote /mnt/efs/tsfm/rui/GAA/output/supp_a/dp_realistic_clean_rerun.csv  cost ~$10.03
